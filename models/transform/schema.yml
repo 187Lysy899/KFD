@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: trf_customers_scd1
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+
+  - name: trf_customers_scd2
+    columns:
+      - name: customer_sk
+        tests:
+          - unique
+          - not_null
