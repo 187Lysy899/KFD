@@ -1,0 +1,13 @@
+sources:
+  - name: kfd_source
+    database: inzyniernia-danych
+    schema: kfd_landing
+    tables:
+      - name: customers
+        identifier: customers
+      - name: products
+        identifier: products
+      - name: orders
+        identifier: orders
+      - name: order_items
+        identifier: order_items
